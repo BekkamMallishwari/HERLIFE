@@ -1,4 +1,4 @@
-import { supabase } from '../supabase/client';
+import { supabase } from '@/services/supabase/client';
 
 export const authService = {
   async signInWithGoogle() {

@@ -1,5 +1,5 @@
-import { ReactNode, HTMLAttributes } from 'react';
-import { motion, HTMLMotionProps } from 'motion/react';
+import { ReactNode } from 'react';
+import { motion, HTMLMotionProps, MotionStyle } from 'motion/react';
 
 type Variant = 'light' | 'dark' | 'blush' | 'wine';
 
@@ -18,7 +18,7 @@ const variantClasses: Record<Variant, string> = {
   wine: 'glass-card-dark',
 };
 
-const variantStyles: Record<Variant, React.CSSProperties> = {
+const variantStyles: Record<Variant, MotionStyle> = {
   light: {},
   dark: {},
   blush: { background: 'rgba(252,212,230,0.55)', borderColor: 'rgba(248,168,204,0.4)' },
